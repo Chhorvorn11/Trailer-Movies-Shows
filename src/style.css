@@ -1,0 +1,61 @@
+*{
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0 ;
+
+  background: #0f172a;
+  color: #fff;
+}
+
+.card {
+  color: #212529;
+}
+
+.card-title, 
+.card-text, 
+.carousel-caption, 
+.carousel-indicators, 
+.navbar-nav {
+  background: none;
+}
+.card-text {
+  color: #212529;
+}
+h1, h2, h3, h4, h5, h6,
+p, span, a, label {
+  background: none;
+}
+.navbar-brand{
+  color: rgb(31, 169, 233);
+  font-weight: 900;
+  font-style: italic;
+  font-size:xx-large;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.card-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+.slideshow-inner {
+    height: 65vh;
+}
+.slide{
+  padding-top: 80px;
+}
+
+/* phones: always 2 columns */
+@media (max-width: 520px) {
+  .card-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    padding: 0 12px 32px;
+  }
+}
+
